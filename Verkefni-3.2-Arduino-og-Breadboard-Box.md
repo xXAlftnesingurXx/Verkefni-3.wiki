@@ -9,3 +9,5 @@
 ![](https://github.com/xXAlftnesingurXx/Verkefni-3/blob/master/myndir/IMG_20191121_101359_resized_20191121_101647076.jpg)
 
 ![](https://github.com/xXAlftnesingurXx/Verkefni-3/blob/master/myndir/IMG_20191121_101401_resized_20191121_101646989.jpg)
+
+![](https://github.com/xXAlftnesingurXx/Verkefni-3/blob/master/myndir/IMG_20191121_101442_resized_20191121_101646789.jpg)
